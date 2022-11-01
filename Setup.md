@@ -2,3 +2,4 @@
 2. Then Library path needs to be set.
 - For Zeiss® set the MTB® Api library path to version of MTB® you are using, found in program files. MTBApi.dll
 - For Prior® download Prior® SDK and set path to [Prior® SDK](https://www.prior.com/wp-content/themes/prior-scientific/download.php?file=13594) PriorScientificSDK.dll
+3. Set Functions to controller buttons by double clicking labels. Functions include all microscope functions & ImageJ & Bio C# scripts. 
