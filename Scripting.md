@@ -1,5 +1,4 @@
 BioImager implements the Microscope class with the following usage.
-
 ```Microscope.MoveLeft(100);
 
 Microscope.TakeImage();
@@ -9,3 +8,5 @@ Microscope.TakeImage();
 Microscope.TakeImageStack();
 
 Microscope.TakeImageStack(25000,25050,10);```
+
+We can also use any of the functions in the Bio library.
